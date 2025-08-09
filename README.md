@@ -6,7 +6,7 @@
 
 ###
 
-### Here are the platform-relevant tools I spend the majorify of my time in:
+### Here are the platform-relevant tools I spend the majority of my time in:
 
 ###
   <a href="https://code.visualstudio.com"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  /></a>
